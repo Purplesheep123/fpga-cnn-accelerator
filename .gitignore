@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+hw/build/
+*.vvp
+*.vcd
+# Vivado / Vitis generated output
+*.jou
+*.log
+.Xil/
